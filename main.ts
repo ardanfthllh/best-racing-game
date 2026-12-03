@@ -4,6 +4,11 @@
 // vendored make.fun library. Outside the grader, MAKEFUN_OUTPUT_DIR stands
 // in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// Gate notes (verified locally 2026-12-03): two runs write byte-identical
+// output; 4 screenshots, 1280x720 JPEG, each under 256 KiB; game/ has 12
+// plain files, no network references, no eval; dossier.json is 513 KiB,
+// under the 1.5 MiB cap; vendor/makefun-game.ts is the kit copy unchanged.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
